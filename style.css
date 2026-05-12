@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* IMAGEM DE FUNDO */
+    background-image: url("fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: white;
+}
+
+header {
+    background-color: #3a1414;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 200px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+
+.container {
+    padding: 40px;
+}
+
+.pizza {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(90, 32, 32, 0.9);
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.texto {
+    width: 50%;
+}
+
+.texto h2 {
+    margin-top: 0;
+}
+
+/* IMAGEM */
+.imagem {
+    width: 45%;
+}
+
+.imagem img {
+    width: 100%;
+    border: 5px solid #3a1414;
+}
