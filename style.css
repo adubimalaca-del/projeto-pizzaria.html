@@ -1,7 +1,7 @@
 
 body{
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 
     background-image: url("image\ 4.png");
     background-size: cover;
@@ -19,22 +19,22 @@ header{
 }
 
 header img{
-    width: 200px;
+    width: 270px;
 }
 
 nav{
-    margin-top: 10px;
+    margin-top: 5px;
 }
 
 nav a{
     color: white;
     text-decoration: none;
-    margin: 0 20px;
-    font-size: 18px;
+    margin: 0 28px;
+    font-size: 30px;
 }
 
 .container{
-    padding: 40px;
+    padding: 60px;
 }
 
 .pizza{
@@ -42,13 +42,14 @@ nav a{
     justify-content: space-between;
     align-items: center;
 
-    background-color: rgba(90, 32, 32, 0.9);
-    padding: 20px;
+    background-color: rgba(90, 32, 32, 0.8);
+    padding: 45px;
     margin-bottom: 40px;
 }
 
 .texto{
-    width: 50%;
+    width: 60%;
+    font-size: 30px;
 }
 
 .texto h2{
@@ -56,10 +57,10 @@ nav a{
 }
 
 .imagem{
-    width: 45%;
+    width: 56%;
 }
 
 .imagem img{
     width: 100%;
-    border: 5px solid #3a1414;
+    border: 10px solid #3a1414;
 }
