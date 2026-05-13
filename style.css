@@ -1,10 +1,9 @@
 
-body {
+body{
     margin: 0;
     font-family: Arial, sans-serif;
 
-    /* IMAGEM DE FUNDO */
-    background-image: url("fundo.jpg");
+    background-image: url("image\ 4.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -13,32 +12,32 @@ body {
     color: white;
 }
 
-header {
+header{
     background-color: #3a1414;
     text-align: center;
     padding: 20px;
 }
 
-header img {
+header img{
     width: 200px;
 }
 
-nav {
+nav{
     margin-top: 10px;
 }
 
-nav a {
+nav a{
     color: white;
     text-decoration: none;
     margin: 0 20px;
     font-size: 18px;
 }
 
-.container {
+.container{
     padding: 40px;
 }
 
-.pizza {
+.pizza{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -48,20 +47,19 @@ nav a {
     margin-bottom: 40px;
 }
 
-.texto {
+.texto{
     width: 50%;
 }
 
-.texto h2 {
+.texto h2{
     margin-top: 0;
 }
 
-/* IMAGEM */
-.imagem {
+.imagem{
     width: 45%;
 }
 
-.imagem img {
+.imagem img{
     width: 100%;
     border: 5px solid #3a1414;
 }
